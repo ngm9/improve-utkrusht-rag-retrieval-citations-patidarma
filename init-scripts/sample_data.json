@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "text": "Utkrusht is a proof of skills marketplace that connects agile teams with verified technical and non technical talent.",
+    "metadata": {"category": "overview", "source": "platform_overview"}
+  },
+  {
+    "id": 2,
+    "text": "Proof of skill assessments at Utkrusht are designed to measure real world problem solving ability rather than rote memorisation.",
+    "metadata": {"category": "assessments", "source": "assessment_design"}
+  },
+  {
+    "id": 3,
+    "text": "Each technical assessment includes scenario driven tasks that mirror challenges candidates would face on the job.",
+    "metadata": {"category": "assessments", "source": "assessment_design"}
+  },
+  {
+    "id": 4,
+    "text": "Assessments are scored using a combination of automated test cases, rubric based manual review, and code quality checks.",
+    "metadata": {"category": "scoring", "source": "scoring_model"}
+  },
+  {
+    "id": 5,
+    "text": "For coding tasks, automated test cases validate functional correctness while reviewers focus on design, readability, and edge case handling.",
+    "metadata": {"category": "scoring", "source": "scoring_model"}
+  },
+  {
+    "id": 6,
+    "text": "Utkrusht supports RAG based assessments where candidates work with pre built retrieval augmented generation systems.",
+    "metadata": {"category": "rag", "source": "rag_assessments"}
+  },
+  {
+    "id": 7,
+    "text": "During RAG tasks, candidates are evaluated on their ability to understand retrieval pipelines, configure vector databases, and improve response quality.",
+    "metadata": {"category": "rag", "source": "rag_assessments"}
+  },
+  {
+    "id": 8,
+    "text": "Proctoring can include screen recording, webcam monitoring, and activity logs to ensure assessment integrity for remote candidates.",
+    "metadata": {"category": "proctoring", "source": "proctoring_policies"}
+  },
+  {
+    "id": 9,
+    "text": "Utkrusht stores proctoring data securely and retains it only for the minimum duration required to complete review and comply with policy.",
+    "metadata": {"category": "proctoring", "source": "proctoring_policies"}
+  },
+  {
+    "id": 10,
+    "text": "Candidates receive a proof of skills profile that summarises their performance across multiple assessments over time.",
+    "metadata": {"category": "profiles", "source": "candidate_profiles"}
+  },
+  {
+    "id": 11,
+    "text": "Proof of skills profiles highlight strengths such as problem solving, code quality, communication, and domain specific expertise.",
+    "metadata": {"category": "profiles", "source": "candidate_profiles"}
+  },
+  {
+    "id": 12,
+    "text": "Hiring managers can filter candidates by proven skills rather than relying only on resumes or years of experience.",
+    "metadata": {"category": "hiring", "source": "employer_benefits"}
+  },
+  {
+    "id": 13,
+    "text": "Utkrusht assessments cover domains such as machine learning, large language models, full stack development, distributed systems, and DevOps.",
+    "metadata": {"category": "domains", "source": "assessment_catalog"}
+  },
+  {
+    "id": 14,
+    "text": "Non technical roles such as sales, human resources, and marketing are assessed through scenario based simulations and structured tasks.",
+    "metadata": {"category": "domains", "source": "assessment_catalog"}
+  },
+  {
+    "id": 15,
+    "text": "The RAG documentation assistant is used internally by Utkrusht staff to answer questions about assessment configuration, scoring, and proctoring.",
+    "metadata": {"category": "rag", "source": "internal_docs"}
+  },
+  {
+    "id": 16,
+    "text": "Retrieval augmented generation combines a search component over external documents with a generation component that produces natural language answers.",
+    "metadata": {"category": "rag", "source": "rag_concepts"}
+  },
+  {
+    "id": 17,
+    "text": "Using external documents in a RAG system helps reduce hallucinations and mitigates language model knowledge cutoff issues.",
+    "metadata": {"category": "rag", "source": "rag_concepts"}
+  },
+  {
+    "id": 18,
+    "text": "ChromaDB is used as the vector database for Utkrusht internal documentation, storing embeddings and metadata for each document chunk.",
+    "metadata": {"category": "infrastructure", "source": "rag_infra"}
+  },
+  {
+    "id": 19,
+    "text": "The documentation collection in ChromaDB is populated automatically by an initialization service when the system is deployed.",
+    "metadata": {"category": "infrastructure", "source": "rag_infra"}
+  },
+  {
+    "id": 20,
+    "text": "All RAG components, including the FastAPI service and ChromaDB, are deployed using Docker and orchestrated via Docker Compose.",
+    "metadata": {"category": "infrastructure", "source": "rag_infra"}
+  },
+  {
+    "id": 21,
+    "text": "Utkrusht encourages candidates to use observability and logging to understand how retrieval results affect final RAG responses.",
+    "metadata": {"category": "best_practices", "source": "engineering_practices"}
+  },
+  {
+    "id": 22,
+    "text": "Improving retrieval parameters such as the number of results returned per query can significantly change the quality of RAG answers.",
+    "metadata": {"category": "best_practices", "source": "engineering_practices"}
+  }
+]
